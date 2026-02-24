@@ -3,6 +3,8 @@ project(BashShell)
 
 set(CMAKE_CXX_STANDARD 17)
 
-add_executable(BashShell main.cpp
-        ShellHandel.cpp
-        ShellHandel.h)
+add_executable(BashShell 
+    main.cpp
+    ShellHandel.cpp
+    ShellHandel.h
+)
