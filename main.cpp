@@ -1,15 +1,16 @@
 #include <iostream>
-#include "include/ShellHandel.h"
+#include "ShellHandel.h"
 using namespace std;
 
 int main() {
     auto* shellHandel = new ShellHandel();
     string input;
     while (true) {
-        cout << "saleh<Shell> ";
-        getline(cin, input);
+        cout << "saleh<Shell> " << endl;
+        std::getline(std::cin >> std::ws, input);
         if (input == "exit")
             break;
+
         vector<string> inputs = shellHandel->TokenInput(input);
         if (!inputs.empty() && inputs[0] == "myjobs") {
             shellHandel->MyJobs();
@@ -19,6 +20,7 @@ int main() {
             }
         }
     }
+
     delete shellHandel;
     return 0;
 }
